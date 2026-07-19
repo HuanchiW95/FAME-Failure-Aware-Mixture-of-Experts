@@ -1,0 +1,45 @@
+name: facet
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.18
+  - pip
+  - pip:
+    # Deep learning — PyTorch with CUDA 12.1
+    - torch==2.5.1+cu121
+    - torchvision==0.20.1+cu121
+    # Transformers ecosystem
+    - transformers==4.46.3
+    - tokenizers==0.20.3
+    - huggingface_hub==0.36.2
+    - safetensors==0.7.0
+    - accelerate==1.13.0
+    # Log parsing
+    - drain3==0.9.11
+    # Data & ML
+    - pandas==2.3.3
+    - numpy==2.2.6
+    - scikit-learn==1.7.2
+    - scipy==1.15.3
+    # Utilities
+    - tqdm==4.67.3
+    - filelock==3.25.2
+    - packaging==26.0
+
+# Hardware requirements:
+#   - CUDA-capable GPU (tested with CUDA 12.2, driver 535.x)
+#   - Minimum 10 GB VRAM recommended for training
+#
+# Installation:
+#   conda env create -f environment.yaml
+#   conda activate facet
+#
+# Note: torch+cu121 wheels are not on the default PyPI index.
+# If the above fails, install PyTorch manually first:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+#   pip install transformers==4.46.3 tokenizers==0.20.3 huggingface_hub==0.36.2 safetensors==0.7.0 accelerate==1.13.0
+#   pip install drain3==0.9.11 pandas==2.3.3 numpy==2.2.6 scikit-learn==1.7.2 scipy==1.15.3
+#   pip install tqdm==4.67.3 filelock==3.25.2 packaging==26.0
