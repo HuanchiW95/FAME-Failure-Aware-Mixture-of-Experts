@@ -26,8 +26,8 @@ Authors:
   {huanchi.wang, zihang.huang, yifang.tian, kristina.dzeparoska}@mail.utoronto.ca
   jacobsen@eecg.toronto.edu, alberto.leongarcia@utoronto.ca
 
-Artifact DOI : 10.5281/zenodo.21893492
-Artifact URL : https://zenodo.org/records/21893492
+Artifact DOI : 10.5281/zenodo.21893491
+Artifact URL : https://zenodo.org/records/21893534
 Source Code  : https://github.com/HuanchiW95/FAME-Failure-Aware-Mixture-of-Experts
 
 ================================================================================
